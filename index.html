@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexChat – Smart Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<div class="chat-wrapper">
+
+  <!-- Header -->
+  <div class="chat-header">
+    <div class="avatar">🤖</div>
+    <div>
+      <h3>NexChat Assistant</h3>
+      <span>Online</span>
+    </div>
+  </div>
+
+  <!-- Chat Body -->
+  <div class="chat-body" id="chatBody">
+    <!-- Preloaded messages -->
+    <div class="message bot">
+      Hello 👋 I'm NexChat. How can I help you today?
+    </div>
+    <div class="message bot">
+      You can ask about features, pricing, or support 🙂
+    </div>
+  </div>
+
+  <!-- Input -->
+  <div class="chat-input">
+    <input type="text" id="messageInput" placeholder="Type your message here..." />
+    <button id="sendBtn">Send</button>
+  </div>
+
+</div>
+
+</body>
+</html>
